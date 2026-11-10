@@ -58,6 +58,11 @@ brew "git-lfs"          # git extension for versioning large files
 brew "gitleaks"         # secrets scanner for git repositories
 brew "fnm"              # faster `nvm` alternative
 brew "go"               # Go language toolchain
+brew "colima"           # container runtime VM for macOS (hosts the docker engine)
+brew "docker"           # docker CLI (the engine runs inside colima)
+brew "docker-compose"   # docker compose CLI plugin
+brew "docker-buildx"    # docker buildx CLI plugin (BuildKit builds)
+brew "docker-credential-helper" # store registry credentials in the macOS keychain
 
 go "github.com/catilac/plistwatch" # plist changes monitoring tool
 
