@@ -63,6 +63,7 @@ brew "docker"           # docker CLI (the engine runs inside colima)
 brew "docker-compose"   # docker compose CLI plugin
 brew "docker-buildx"    # docker buildx CLI plugin (BuildKit builds)
 brew "docker-credential-helper" # store registry credentials in the macOS keychain
+brew "nginx"           # web server, used to validate nginx configs locally (`nginx -t`)
 
 go "github.com/catilac/plistwatch" # plist changes monitoring tool
 
