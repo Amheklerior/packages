@@ -33,7 +33,6 @@ brew "fd"               # `find` alternative
 brew "xh"               # `curl` alternative
 brew "ripgrep"          # `grep` replacement
 brew "procs"            # `ps` replacement
-brew "gnupg"            # encryption and signing tool
 brew "stow"             # symlinking manager for dotfiles
 brew "fzf"              # general-purpose fuzzy finder
 
