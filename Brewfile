@@ -83,6 +83,8 @@ brew "tree-sitter-cli"  # parser generator (used for Neovim syntax highlighting)
 # ------------------------------------------------------------------------------
 
 # my workflow core apps
+cask "1password"        # password manager, SSH keys store and SSH agent
+cask "1password-cli"    # 1Password CLI (`op`)
 cask "raycast"          # Spotlight replacement (and much more...)
 cask "alt-tab"          # alt-tab window switcher
 cask "hiddenbar"        # menu bar customization tool
